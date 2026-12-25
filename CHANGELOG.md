@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/sentdm/sent-dm-voice-agents-typescript/compare/v0.2.0...v0.2.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **sdk:** fix(voice-agents): take the dependency releases that fix published advisories ([201b0df](https://github.com/sentdm/sent-dm-voice-agents-typescript/commit/201b0df11e9a9c1e0df11eaff00820aaaef4158e))
+
 ## [0.2.0](https://github.com/sentdm/sent-dm-voice-agents-typescript/compare/v0.1.1...v0.2.0) (2026-11-02)
 
 
